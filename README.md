@@ -1,6 +1,6 @@
 # RF2Digital 웹사이트 퍼블리싱
 
-`rf2digital-publishing-2024` · 2024년 시작 · 공개 저장소.
+`2024-rf2digital-publishing` · 2024년 시작 · 공개 저장소.
 기업 소개·기술·솔루션 화면의 HTML·CSS·JavaScript 퍼블리싱 자료.
 최초 Git 기록은 2024-08-05. 실제 사업 시작일과 최종 운영 반영 여부는 별도 확인 필요.
 
@@ -46,7 +46,7 @@ GitHub의 아래 파일 링크는 코드 보기용이며, 웹사이트 미리보
 
 ## 관련 저장소
 
-[rf2digital-renewal-2024](https://github.com/sisogame/rf2digital-renewal-2024)에 별도 수정 자료 보관.
+[2024-rf2digital-renewal](https://github.com/sisogame/2024-rf2digital-renewal)에 별도 수정 자료 보관.
 두 저장소에 같은 파일과 다른 파일이 함께 있으며, 리뉴얼에는 `index_v2.html` 등이 추가됨.
 어느 쪽이 최종본인지 확인되기 전 병합·삭제·덮어쓰기 금지.
 
